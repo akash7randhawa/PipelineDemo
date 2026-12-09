@@ -10,5 +10,5 @@ clean-targets:
   - "dbt_packages"
 
 models:
-  analytics:
+  Analytics:
     +materialized: table

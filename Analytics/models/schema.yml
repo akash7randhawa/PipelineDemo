@@ -46,7 +46,7 @@ models:
         relation: True
         columns: True
     columns:
-      - name: job_locations
+      - name: job_location
         description: Postings location; the grain.
       - name: postings
         description: Postings counted for the location.
