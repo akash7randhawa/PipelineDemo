@@ -3,5 +3,5 @@ Analytics:
   outputs:
     prod:
       type: duckdb
-      path: 'D:/Akash/VS Code/PipelineDemo/data/prod.duckdb'
+      path: ../data/prod.duckdb
       threads : 4
