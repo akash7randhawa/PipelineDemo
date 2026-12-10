@@ -43,6 +43,7 @@ jobs:
 
       # Publish warehouse as a DuckDB table
       - name: Prepare warehouse
+        working-directory: Analytics
         run: |
           uv run --with duckdb==1.5.5 python - <<'PY'
           import duckdb
