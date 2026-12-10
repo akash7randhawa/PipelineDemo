@@ -1,0 +1,7 @@
+Analytics:
+  target: prod
+  outputs:
+    prod:
+      type: duckdb
+      path: 'D:/Akash/VS Code/PipelineDemo/data/prod.duckdb'
+      threads : 4
